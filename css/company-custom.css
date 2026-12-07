@@ -1413,3 +1413,11 @@ article .dark-section,
         gap: 4px;
     }
 }
+
+/* 연혁: 매치허브 로고 */
+.entry.clr p img.jan-history-logo {
+    display: block;
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+}
