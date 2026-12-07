@@ -1692,3 +1692,18 @@ body.oceanwp-theme #site-header #site-navigation,
 .entry.clr .jan-p-korea-industrial-complex-corp {
     --h: 34px;
 }
+
+/* 로고 이미지 카드: 잘리지 않게 여백을 두고 전체 표시 */
+.entry.clr .jan-thumb.jan-thumb-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 28px;
+    background: #fff;
+    border-bottom: 1px solid #EBEBEB;
+}
+
+.entry.clr .jan-thumb.jan-thumb-logo img {
+    height: auto;
+    object-fit: contain;
+}
